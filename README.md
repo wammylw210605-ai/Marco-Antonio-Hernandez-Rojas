@@ -1,4 +1,4 @@
-# Hola, soy [Tu Nombre]
+# Hola, soy Marco Antonio Hernández Rojas
 
 Estudiante de **Actuaría y Ciencia de Datos** enfocado en modelación estocástica, valoración de derivados, análisis de riesgo financiero y métodos cuantitativos aplicados. Me interesa desarrollar soluciones analíticas reproducibles que conecten la teoría matemática y estadística con la simulación computacional y la toma de decisiones basada en evidencia.
 
